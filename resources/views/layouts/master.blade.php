@@ -9,8 +9,6 @@
   {{-- CSS --}}
   <link rel="stylesheet" href="{{ asset('css/global.css') }}">
 
-  {{-- Fontawesome --}}
-  {{-- <link rel="stylesheet" href="{{ asset('css/all.min.css') }}"> --}}
   {{-- ======== BootstrapCSS ============= --}}
   @vite(['resources/css/app.css', 'resources/js/app.js'])
 
