@@ -8,3 +8,30 @@
   /* --text: #0F172A; */
   /* --muted: #64748B; */
 }
+
+input::placeholder {
+  color: hsl(0, 0%, 80%) !important;
+}
+
+input {
+  color: hsl(0, 0%, 33%) !important;
+}
+
+body {
+  background-color: hsl(0, 0%, 95%);
+}
+
+.navbar {
+  background-color: hsl(0, 0%, 99%) !important;
+}
+
+
+#cart,
+#search-btn {
+  transition: 0.15s ease-in-out transform;
+}
+
+#cart:active,
+#search-btn:active {
+  transform: scale(.9);
+}
