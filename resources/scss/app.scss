@@ -1,0 +1,46 @@
+// resources/scss/app.scss
+
+// 1. Import Bootstrap functions/variables/mixins first
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/mixins";
+
+// 2. Your custom colors & overrides (BEFORE importing Bootstrap components)
+$orange: #f97316;
+$blue: #2563eb;
+// $blue: #e67e22;
+
+// ============================================================================
+// Add your colors to Bootstrap's theme map
+$theme-colors: map-merge(
+  $theme-colors,
+  (
+    "orange": #f97316,
+    "blue-custom": #2563eb,
+    // "blue" already exists in Bootstrap, use a different name
+  )
+);
+
+// Override focus color
+$input-focus-border-color: #f97316;
+$input-focus-box-shadow: 0 0 0 0.15rem rgba(#f97316, 0.25);
+
+// 3. Import the rest of Bootstrap
+@import "bootstrap/scss/bootstrap";
+
+// 4. Your custom components (AFTER Bootstrap)
+.btn-orange {
+  @include button-variant($orange, $orange);
+}
+
+.btn-outline-orange {
+  @include button-outline-variant($orange);
+}
+
+.btn-blue {
+  @include button-variant($blue, $blue);
+}
+
+.btn-outline-blue {
+  @include button-outline-variant($blue);
+}

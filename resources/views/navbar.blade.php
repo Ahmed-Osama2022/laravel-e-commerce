@@ -1,16 +1,20 @@
 {{-- Navbar --}}
 <nav class="navbar navbar-expand-lg bg-light">
   <div class="container-fluid justify-content-between">
-    <a class="navbar-brand" href="#">Navbar</a>
+    <a class="navbar-brand" href="#">
+      {{-- logo image --}}
+      <img src="{{ asset('images/logo.jpg') }}" class="img-fluid rounded-pill" width="57" height="57" alt="logo image">
+      <span>Brand name</span>
+    </a>
 
     <form class="d-flex" role="search">
-      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+      <input class="form-control rounded-5 me-2" type="search" placeholder="Search" aria-label="Search" />
       {{-- <button class="btn btn-outline-success" type="submit">Search</button> --}}
-      <button class="btn btn-outline-success" type="submit"></i>
+      <button class="btn btn-outline-orange  rounded-circle" type="submit"></i>
         {{-- <i class="fas fa-search"></i> --}}
         <i class="fa-solid fa-magnifying-glass"></i>
-
       </button>
+      {{-- <p class="text-blue-custom">blue</p> --}}
     </form>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
