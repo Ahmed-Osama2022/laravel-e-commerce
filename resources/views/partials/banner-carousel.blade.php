@@ -15,6 +15,17 @@
   .carousel-caption {
     z-index: 200000000000000000;
   }
+
+
+  /* for small screen sizes  */
+  @media (max-width: 767px) {
+
+    #carouselExampleCaptions:hover #fade-shape,
+    #carouselExampleCaptions:focus-within #fade-shape {
+      opacity: 0;
+      transform: translateY(100%);
+    }
+  }
 </style>
 
 <div id="carouselExampleCaptions" class="carousel slide position-relative" data-bs-ride="false">
