@@ -35,7 +35,8 @@
     {{-- The cart icon --}}
     <a href="#" id="cart" class="d-none d-lg-block me-3 rounded-pill bg-orange px-3 py-2 position-relative"
        style="width: fit-content;">
-      <i class="fa-solid fa-cart-shopping text-white" style="font-size: 14px"></i>
+      {{-- <i class="fa-solid fa-cart-shopping text-white" style="font-size: 14px"></i> --}}
+      <i class="fa-solid fa-bag-shopping text-white" style="font-size: 16px"></i>
       <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-blue-dark">
         3
       </span>
