@@ -109,7 +109,7 @@
     </form>
 
     {{-- Mobile: icon only, triggers overlay --}}
-    <button id="search-btn" class="d-md-none btn btn-outline-orange rounded-circle" type="button">
+    <button id="search-btn" class="ms-auto me-2 d-md-none btn btn-outline-orange rounded-circle" type="button">
       <i class="fa-solid fa-magnifying-glass"></i>
     </button>
 

@@ -8,7 +8,7 @@
 
   #carouselExampleCaptions:hover #fade-shape,
   #carouselExampleCaptions:focus-within #fade-shape {
-    opacity: 16%;
+    opacity: 8%;
     transform: translateY(0);
   }
 
