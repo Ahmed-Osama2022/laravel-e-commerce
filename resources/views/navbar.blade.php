@@ -1,5 +1,11 @@
 {{-- Navbar --}}
+
 <nav class="navbar navbar-expand-lg bg-light">
+  <style>
+    .navbar {
+      background-color: hsl(0, 0%, 99%) !important;
+    }
+  </style>
   <div class="container-fluid justify-content-between">
     <a class="navbar-brand" href="#">
       {{-- logo image --}}
@@ -8,7 +14,7 @@
     </a>
 
     <form class="d-flex" role="search">
-      <input class="form-control rounded-5 me-2 " type="search" placeholder="Search" aria-label="Search" />
+      <input class="form-control rounded-5 me-2" type="search" placeholder="Search" aria-label="Search" />
       {{-- <button class="btn btn-outline-success" type="submit">Search</button> --}}
       <button id="search-btn" class="btn btn-outline-orange  rounded-circle" type="submit"></i>
         <i class="fa-solid fa-magnifying-glass"></i>
@@ -24,16 +30,13 @@
         3
       </span>
     </a>
+
+    {{-- Button fpr the phone menu --}}
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
             aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 
       <span class="navbar-toggler-icon"></span>
 
     </button>
-
-    {{-- @dd(Request::is('/')) --}}
-    {{-- @dd(request()->is('/')) --}}
-    {{-- @dd(request()->routeIs('home')) --}}
-
   </div>
 </nav>

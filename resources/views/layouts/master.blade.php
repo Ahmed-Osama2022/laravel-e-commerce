@@ -21,6 +21,8 @@
   <header>
     {{-- NAVBAR --}}
     @include('navbar')
+    @include('nav-links')
+
   </header>
 
   <main class="my-3">

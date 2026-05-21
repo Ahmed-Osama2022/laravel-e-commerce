@@ -8,23 +8,29 @@
 // 2. Your custom colors & overrides (BEFORE importing Bootstrap components)
 $orange: #f97316;
 $blue: #2563eb;
-// $blue: #e67e22;
+// $blue-dark: #172445;
+$blue-dark: #253a6f;
+$blue-light: #224cb5;
 
 // ============================================================================
 // Add your colors to Bootstrap's theme map
 $theme-colors: map-merge(
   $theme-colors,
   (
-    "orange": #f97316,
-    "blue-custom": #2563eb,
-    "blue-dark": #172445,
+    "orange": $orange,
+    "blue-custom": $blue,
+    "blue-dark": $blue-dark,
     // "blue" already exists in Bootstrap, use a different name
   )
 );
 
 // Override focus color
-$input-focus-border-color: #f97316;
-$input-focus-box-shadow: 0 0 0 0.15rem rgba(#f97316, 0.25);
+$input-focus-border-color: $orange;
+$input-focus-box-shadow: 0 0 0 0.15rem rgba($orange, 0.25);
+
+$nav-link-color: $blue-light;
+$nav-link-hover-color: darken($orange, 15%);
+// $nav-link-active-bg: $orange; // covers .active globally (tabs, pills, etc.)
 
 // 3. Import the rest of Bootstrap
 @import "bootstrap/scss/bootstrap";
