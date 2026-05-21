@@ -1,10 +1,10 @@
 {{-- The 2nd navbar --}}
 <div class="nav-links">
-  <div class="container-fluid d-flex align-items-center flex-row">
+  <div class="container-fluid d-flex align-items-center flex-row shadow-sm">
     <div class="d-flex flex-row ">
       <style>
         .nav-links {
-          background-color: hsl(0, 0%, 90%);
+          background-color: hsl(0, 23%, 93%);
         }
 
         #all-category-icon {
@@ -31,6 +31,7 @@
 
     </div>
     {{-- border between them --}}
+    <div class="opacity-75 text-muted"> | </div>
     {{-- Nav links --}}
     <div class="">
       <ul class="nav nav-fill">

@@ -1,9 +1,18 @@
 {{-- Navbar --}}
-
 <nav class="navbar navbar-expand-lg bg-light">
   <style>
     .navbar {
       background-color: hsl(0, 0%, 99%) !important;
+    }
+
+    #cart,
+    #search-btn {
+      transition: 0.15s ease-in-out transform;
+    }
+
+    #cart:active,
+    #search-btn:active {
+      transform: scale(.9);
     }
   </style>
   <div class="container-fluid justify-content-between">
