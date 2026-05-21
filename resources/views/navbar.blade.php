@@ -18,7 +18,7 @@
   <div class="container-fluid justify-content-between">
     <a class="navbar-brand" href="#">
       {{-- logo image --}}
-      <img src="{{ asset('images/logo.jpg') }}" class="img-fluid rounded-pill" width="57" height="57" alt="logo image">
+      <img src="{{ asset('images/logo.jpg') }}" class="img-fluid rounded-pill" width="37" height="37" alt="logo image">
       <span>Brand name</span>
     </a>
 
@@ -33,7 +33,8 @@
 
 
     {{-- The cart icon --}}
-    <a href="#" id="cart" class="me-3 rounded-pill bg-orange px-3 py-2 position-relative" style="width: fit-content;">
+    <a href="#" id="cart" class="d-none d-lg-block me-3 rounded-pill bg-orange px-3 py-2 position-relative"
+       style="width: fit-content;">
       <i class="fa-solid fa-cart-shopping text-white" style="font-size: 14px"></i>
       <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-blue-dark">
         3

@@ -13,6 +13,7 @@
   {{-- CSS --}}
 
   <link rel="stylesheet" href="{{ asset('css/global.css') }}">
+  <link rel="stylesheet" href="{{ asset('css/footer.css') }}">
 
   <title>Laravel | E-commerce</title>
 </head>
@@ -22,10 +23,10 @@
     {{-- NAVBAR --}}
     @include('navbar')
     @include('nav-links')
-
+    @include('nav-links-mobile')
   </header>
 
-  <main class="my-3">
+  <main class="">
     {{-- <section id=""></section> --}}
     @yield('content')
   </main>

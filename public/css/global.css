@@ -1,12 +1,21 @@
 :root {
-  --primary-color: #F97316;
-  --accent-color: #2563EB;
+  --orange-color: #F97316;
+  --blue-color: #2563EB;
+  --blue-dark-color: #253a6f;
+  --blue-light-color: #224cb5;
 
   --bg: #F8FAFC;
   --surface: #FFFFFF;
 
   /* --text: #0F172A; */
   /* --muted: #64748B; */
+
+  /* transitions time */
+  --long-trans: 0.4s;
+  --short-trans: 0.2s;
+  /* some special font edit */
+  --ff: "Sora", sans-serif;
+  --h1-font: bold max(36px, 4vw) / max(48px, 5vw) var(--ff);
 }
 
 input::placeholder {

@@ -1,5 +1,5 @@
 {{-- The 2nd navbar --}}
-<div class="nav-links">
+<div class="d-none d-lg-block nav-links bg-white">
   <div class="container-fluid d-flex align-items-center flex-row shadow-sm">
     <div class="d-flex flex-row ">
       <style>
