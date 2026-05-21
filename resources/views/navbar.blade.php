@@ -14,40 +14,167 @@
     #search-btn:active {
       transform: scale(.9);
     }
+
+    /* Search Overlay */
+    .search-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.92);
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .search-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .search-overlay__close {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.5rem;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.75rem;
+      cursor: pointer;
+    }
+
+    .search-overlay__label {
+      color: #fff;
+      font-size: 1.1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .search-overlay__hint {
+      color: #aaa;
+      margin-bottom: 1.5rem;
+    }
+
+    .search-overlay__input-wrapper {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      max-width: 600px;
+      border-bottom: 2px solid #fff;
+    }
+
+    .search-overlay__input {
+      flex: 1;
+      background: none;
+      border: none;
+      outline: none;
+      color: #fff;
+      font-size: 1.25rem;
+      padding: 0.5rem 0;
+    }
+
+    .search-overlay__input::placeholder {
+      color: #888;
+    }
+
+    .search-overlay__input::-webkit-search-cancel-button {
+      display: none;
+    }
+
+    .search-overlay__submit {
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
   </style>
+
   <div class="container-fluid justify-content-between">
     <a class="navbar-brand" href="#">
-      {{-- logo image --}}
       <img src="{{ asset('images/logo.jpg') }}" class="img-fluid rounded-pill" width="37" height="37" alt="logo image">
       <span>Brand name</span>
     </a>
 
-    <form class="d-flex" role="search">
-      <input class="form-control rounded-5 me-2" type="search" placeholder="Search" aria-label="Search" />
-      {{-- <button class="btn btn-outline-success" type="submit">Search</button> --}}
-      <button id="search-btn" class="btn btn-outline-orange  rounded-circle" type="submit"></i>
+    {{-- Desktop: normal search bar --}}
+    <form class="d-none d-md-flex" role="search">
+      <input class="form-control rounded-5 me-2" type="search" placeholder="Search by any products or category"
+             aria-label="Search" />
+      <button id="search-btn-desktop" class="btn btn-outline-orange rounded-circle" type="submit">
         <i class="fa-solid fa-magnifying-glass"></i>
       </button>
-      {{-- <p class="text-blue-custom">blue</p> --}}
     </form>
 
+    {{-- Mobile: icon only, triggers overlay --}}
+    <button id="search-btn" class="d-md-none btn btn-outline-orange rounded-circle" type="button">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
 
-    {{-- The cart icon --}}
+    {{-- Cart icon --}}
     <a href="#" id="cart" class="d-none d-lg-block me-3 rounded-pill bg-orange px-3 py-2 position-relative"
        style="width: fit-content;">
-      {{-- <i class="fa-solid fa-cart-shopping text-white" style="font-size: 14px"></i> --}}
       <i class="fa-solid fa-bag-shopping text-white" style="font-size: 16px"></i>
       <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-blue-dark">
         3
       </span>
     </a>
 
-    {{-- Button fpr the phone menu --}}
+    {{-- Mobile menu toggler --}}
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
             aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-
       <span class="navbar-toggler-icon"></span>
-
     </button>
   </div>
 </nav>
+
+{{-- Search Overlay (mobile only) --}}
+<div id="search-overlay" class="search-overlay d-md-none">
+  <button id="search-close" class="search-overlay__close" type="button">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+
+  {{-- <form class="search-overlay__form" action="{{ route('search') }}" method="GET"> --}}
+  <form class="search-overlay__form" action="" method="GET">
+    <h5 class="search-overlay__label">Search Our Site</h5>
+    <p class="search-overlay__hint">I'm looking for…</p>
+
+    <div class="search-overlay__input-wrapper">
+      <input id="search-overlay-input" class="search-overlay__input" type="search" name="q"
+             placeholder="Products, categories..." autocomplete="off" />
+      <button class="search-overlay__submit" type="submit">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
+  </form>
+</div>
+
+<script>
+  const searchToggle = document.getElementById('search-btn');
+  const searchOverlay = document.getElementById('search-overlay');
+  const searchClose = document.getElementById('search-close');
+  const searchInput = document.getElementById('search-overlay-input');
+
+  searchToggle.addEventListener('click', () => {
+    searchOverlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    searchInput.focus();
+  });
+
+  searchClose.addEventListener('click', closeSearch);
+
+  function closeSearch() {
+    searchOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeSearch();
+  });
+
+  searchOverlay.addEventListener('click', e => {
+    if (e.target === searchOverlay) closeSearch();
+  });
+</script>

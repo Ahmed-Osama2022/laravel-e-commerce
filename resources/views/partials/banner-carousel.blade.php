@@ -13,7 +13,7 @@
   }
 
   .carousel-caption {
-    z-index: 200000000000000000;
+    z-index: 2000;
   }
 
 

@@ -1,8 +1,9 @@
 <style>
   .navlinks-mobile ul {
     list-style: none;
-    background-color: hsla(0, 0%, 100%, .1);
-    backdrop-filter: blur(4px);
+    /* background-color: hsla(0, 0%, 100%, .1); */
+    background-color: hsla(0, 0%, 95%, 1);
+    /* backdrop-filter: blur(4px); */
   }
 
   .navlinks-mobile ul li,
