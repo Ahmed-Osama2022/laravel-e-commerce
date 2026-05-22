@@ -8,9 +8,14 @@
 // 2. Your custom colors & overrides (BEFORE importing Bootstrap components)
 $orange: #f97316;
 $orange-light: #f9741679;
-$blue: #2563eb;
+// $blue: #2563eb;
+// $blue: #2540af;
+$blue: #1e40af;
+
 // $blue-dark: #172445;
-$blue-dark: #253a6f;
+// $blue-dark: #253a6f;
+$blue-dark: #1a3a6b;
+
 $blue-light: #224cb5;
 
 // ============================================================================
@@ -28,8 +33,8 @@ $theme-colors: map-merge(
 );
 
 // Override focus color
-$input-focus-border-color: $orange;
-$input-focus-box-shadow: 0 0 0 0.15rem rgba($orange, 0.25);
+$input-focus-border-color: $blue;
+$input-focus-box-shadow: 0 0 0 0.15rem rgba($blue, 0.25);
 
 $nav-link-color: $blue-light;
 $nav-link-hover-color: darken($orange, 15%);

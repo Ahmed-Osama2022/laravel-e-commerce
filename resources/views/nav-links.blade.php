@@ -1,10 +1,10 @@
 {{-- The 2nd navbar --}}
-<div class="d-none d-lg-block nav-links bg-white">
-  <div class="container-fluid d-flex align-items-center flex-row shadow-sm">
+<div class="container d-none d-lg-block nav-links bg-white mb-3">
+  <div class=" d-flex align-items-center flex-row">
     <div class="d-flex flex-row ">
       <style>
         .nav-links {
-          background-color: hsl(0, 23%, 93%);
+          /* background-color: hsl(0, 23%, 93%); */
         }
 
         #all-category-icon {
@@ -23,8 +23,7 @@
           transform: scale(.95);
         }
       </style>
-      <button
-              class="border-0 d-flex all-category-btn flex-row align-items-center justify-content-between gap-2 btn btn-outline-orange">
+      <button class="border-0 d-flex all-category-btn flex-row align-items-center justify-content-between gap-2 btn text-orange">
         <i class="fa-solid fa-bars-staggered fs-6" id="all-category-icon"></i>
         <span class="">All Categories</span>
       </button>

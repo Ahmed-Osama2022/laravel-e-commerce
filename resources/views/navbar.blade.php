@@ -1,8 +1,8 @@
 {{-- Navbar --}}
-<nav class="navbar navbar-expand-lg bg-light">
+<nav class="navbar navbar-expand-lg bg-white">
   <style>
     .navbar {
-      background-color: hsl(0, 0%, 99%) !important;
+      /* background-color: hsl(0, 0%, 99%) !important; */
     }
 
     #cart,
@@ -93,17 +93,17 @@
     }
   </style>
 
-  <div class="container-fluid justify-content-between">
+  <div class="container justify-content-between">
     <a class="navbar-brand" href="#">
       <img src="{{ asset('images/logo.jpg') }}" class="img-fluid rounded-pill" width="37" height="37" alt="logo image">
-      <span>Brand name</span>
+      <span class="text-blue-custom">Brand name</span>
     </a>
 
     {{-- Desktop: normal search bar --}}
     <form class="d-none d-md-flex" role="search">
       <input class="form-control rounded-5 me-2" type="search" placeholder="Search by any products or category"
              aria-label="Search" />
-      <button id="search-btn-desktop" class="btn btn-outline-orange rounded-circle" type="submit">
+      <button id="search-btn-desktop" class="btn btn-outline-blue-custom rounded-circle" type="submit">
         <i class="fa-solid fa-magnifying-glass"></i>
       </button>
     </form>
@@ -114,10 +114,9 @@
     </button>
 
     {{-- Cart icon --}}
-    <a href="#" id="cart" class="d-none d-lg-block me-3 rounded-pill bg-orange px-3 py-2 position-relative"
-       style="width: fit-content;">
-      <i class="fa-solid fa-bag-shopping text-white" style="font-size: 16px"></i>
-      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-blue-dark">
+    <a href="#" id="cart" class="d-none d-lg-block me-3 py-1 px-2 position-relative" style="width: fit-content;">
+      <i class="fa-solid fa-bag-shopping text-blue-custom" style="font-size: 20px"></i>
+      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-orange">
         3
       </span>
     </a>
@@ -129,6 +128,8 @@
     </button>
   </div>
 </nav>
+
+<hr class="container my-1" />
 
 {{-- Search Overlay (mobile only) --}}
 <div id="search-overlay" class="search-overlay d-md-none">

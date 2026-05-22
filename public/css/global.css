@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 :root {
   --orange-color: #F97316;
   --blue-color: #2563EB;
@@ -14,21 +16,26 @@
   --long-trans: 0.4s;
   --short-trans: 0.2s;
   /* some special font edit */
-  --ff: "Sora", sans-serif;
+  --ff: "Inter", sans-serif;
   --h1-font: bold max(36px, 4vw) / max(48px, 5vw) var(--ff);
 }
 
+body {
+  /* background-color: hsl(0, 0%, 95%); */
+  /* background-color: hsl(0, 0%, 99%); */
+}
+
+body * {
+  font-family: "Inter", sans-serif;
+}
+
 input::placeholder {
-  color: hsl(0, 0%, 80%) !important;
+  color: hsl(0, 0%, 50%) !important;
   font-size: small;
 }
 
 input {
   color: hsl(0, 0%, 33%) !important;
-}
-
-body {
-  background-color: hsl(0, 0%, 95%);
 }
 
 /* For all buttons */
@@ -39,4 +46,8 @@ button {
 
 button:active {
   transform: scale(.9);
+}
+
+.h1-font {
+  font: var(--h1-font);
 }
