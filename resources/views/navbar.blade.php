@@ -1,5 +1,5 @@
 {{-- Navbar --}}
-<nav class="navbar navbar-expand-lg bg-white">
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
   <style>
     .navbar {
       /* background-color: hsl(0, 0%, 99%) !important; */
@@ -13,6 +13,14 @@
     #cart:active,
     #search-btn:active {
       transform: scale(.9);
+    }
+
+    #cart i {
+      transition: all 0.2s ease;
+    }
+    #cart:hover i {
+      transform: scale(1.15);
+      color: var(--bs-orange, #ff5722) !important;
     }
 
     /* Search Overlay */
@@ -94,9 +102,9 @@
   </style>
 
   <div class="container justify-content-between">
-    <a class="navbar-brand" href="#">
-      <img src="{{ asset('images/logo.jpg') }}" class="img-fluid rounded-pill" width="37" height="37" alt="logo image">
-      <span class="text-blue-custom">Brand name</span>
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="{{ asset('images/logo.jpg') }}" class="img-fluid rounded-pill me-2 border border-2" width="37" height="37" alt="logo image" style="border-color: var(--bs-blue-custom) !important">
+      <span class="text-blue-custom fw-bold fs-4">Brand name</span>
     </a>
 
     {{-- Desktop: normal search bar --}}

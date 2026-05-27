@@ -1,18 +1,28 @@
 <style>
   .carousel-item img {
-    filter: brightness(0.8);
+    filter: brightness(0.65);
     /* filter: grayscale(35%); */
+  }
+  .carousel-item.active img {
+    animation: zoomIn 4s ease-out both;
+  }
+  @keyframes zoomIn {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.2); }
   }
 
   #fade-shape {
-    background: #1E40AF;
-    background: linear-gradient(90deg, rgba(30, 64, 175, 0.65) 0%, rgba(181, 181, 181, 1) 91%);
+    background: #0f2c59; /* use new deep blue */
+    background: linear-gradient(90deg, rgba(15, 44, 89, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
 
-    opacity: 25%;
+    opacity: 50%;
     /* transform: translateY(100%); */
     /* transition: opacity 0.4s ease, transform 0.4s ease; */
     z-index: 1;
   }
+
+  .carousel-caption .btn { transition: transform 0.3s ease; }
+  .carousel-caption .btn:hover { transform: translateY(-3px) scale(1.03); }
 
   /* #carouselExampleCaptions:hover #fade-shape,
   #carouselExampleCaptions:focus-within #fade-shape {
