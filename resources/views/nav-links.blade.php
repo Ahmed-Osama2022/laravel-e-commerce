@@ -1,6 +1,6 @@
 {{-- The 2nd navbar --}}
-<div class="container d-none d-lg-block nav-links bg-white mb-3 shadow-sm rounded">
-  <div class="d-flex align-items-center flex-row px-2 py-1">
+<div class="d-none d-lg-block nav-links bg-white border-top mb-3 shadow-sm">
+  <div class="container d-flex align-items-center flex-row py-1">
     <div class="d-flex flex-row ">
       <style>
         .nav-links {
@@ -23,7 +23,7 @@
         .all-category-btn:active {
           transform: scale(.95);
         }
-        
+
         .main-nav-link {
           color: #495057;
           font-weight: 500;
@@ -49,7 +49,7 @@
 
     {{-- border between them --}}
     <div class="vr mx-3 text-secondary opacity-25"></div>
-    
+
     {{-- Nav links --}}
     <div class="flex-grow-1">
       <ul class="nav">
