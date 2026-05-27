@@ -1,60 +1,90 @@
 <style>
-  .navlinks-mobile ul {
-    list-style: none;
-    /* background-color: hsla(0, 0%, 100%, .1); */
-    background-color: hsla(0, 0%, 95%, 1);
-    /* backdrop-filter: blur(4px); */
-  }
-
-  .navlinks-mobile ul li,
-  .navlinks-mobile ul li {
-    color: var(--blue-light-color);
-  }
-
-  .navlinks-mobile ul li.active,
-  .navlinks-mobile ul li:hover {
-    color: var(--orange-color);
-  }
-
   .navlinks-mobile {
     position: fixed;
     right: 0;
     left: 0;
     bottom: 0;
-    z-index: 20;
+    z-index: 1030; /* Matches Bootstrap fixed/sticky z-index */
   }
 
-  /* Fix issue for overlap */
-  .navlinks-mobile .items {
-    margin-block: -14px;
+  .navlinks-mobile-ul {
+    list-style: none;
+    margin: 0;
+    background-color: #ffffff;
+    /* Soft shadow to separate from content */
+    box-shadow: 0 -0.125rem 0.25rem rgba(10, 28, 58, 0.075);
+  }
+
+  .navlinks-mobile-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #495057; /* Matches desktop main-nav-link default color */
+    text-decoration: none;
+    padding: 0.5rem 0;
+    font-size: 0.75rem;
+    font-weight: 500;
+    transition: color 0.2s ease-in-out, transform 0.2s ease;
+  }
+
+  .navlinks-mobile-link i {
+    font-size: 1.25rem;
+    margin-bottom: 0.15rem;
+    transition: transform 0.2s ease;
+  }
+
+  .navlinks-mobile-link:hover,
+  .navlinks-mobile-link.active {
+    color: var(--bs-orange, #ff5722); /* Orange accent */
+  }
+
+  .navlinks-mobile-link:active i {
+    transform: scale(0.9);
   }
 </style>
 
 {{-- For < Desktop screens (Mobile & Tablets) --}}
 <div class="navlinks-mobile d-block d-lg-none" data-aos="fade-up">
-  <div class="items">
-    <ul class="d-flex gap-3 flex-row p-4 justify-content-around align-items-center rounded shadow">
-      <a href="{{ route('home') }}">
-        <li class="{{ Route::is('home') ? 'active' : '' }}"><i class="fa-solid fa-house fs-4"></i></li>
+  <ul class="navlinks-mobile-ul d-flex flex-row justify-content-around align-items-center w-100">
+    
+    <!-- Home -->
+    <li class="flex-grow-1 text-center">
+      <a href="{{ route('home') }}" class="navlinks-mobile-link {{ Route::is('home') ? 'active' : '' }}" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
       </a>
+    </li>
 
-      <a href="/about">
-        <li class="{{ request()->is('about') ? 'active' : '' }}"><i class="fa-solid fa-user fs-4"></i></li>
+    <!-- Categories / Shop -->
+    <li class="flex-grow-1 text-center">
+      <a href="/shop" class="navlinks-mobile-link {{ request()->is('shop') ? 'active' : '' }}" aria-label="Shop">
+        <i class="fa-solid fa-layer-group"></i>
+        <span>Categories</span>
       </a>
+    </li>
 
-      <a href="/services">
-        <li class="{{ request()->is('services') ? 'active' : '' }}"><i class="fa-solid fa-screwdriver-wrench fs-4"></i>
-        </li>
+    <!-- Cart -->
+    <li class="flex-grow-1 text-center">
+      <a href="/cart" class="navlinks-mobile-link {{ request()->is('cart') ? 'active' : '' }}" aria-label="Cart">
+        <div class="position-relative">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <!-- Optional badge inside cart -->
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-orange" style="font-size: 0.6rem; padding: 0.2em 0.4em;">
+            3
+          </span>
+        </div>
+        <span>Cart</span>
       </a>
+    </li>
 
-      <a href="/work">
-        <li class="{{ request()->is('work') ? 'active' : '' }}"><i class="fa-solid fa-laptop-code fs-4"></i></li>
+    <!-- Profile -->
+    <li class="flex-grow-1 text-center">
+      <a href="/profile" class="navlinks-mobile-link {{ request()->is('profile') ? 'active' : '' }}" aria-label="Profile">
+        <i class="fa-regular fa-user"></i>
+        <span>Profile</span>
       </a>
+    </li>
 
-      <a href="/contact">
-        <li class="{{ request()->is('contact') ? 'active' : '' }}"><i class="fa-solid fa-envelope fs-4"></i></li>
-      </a>
-
-    </ul>
-  </div>
+  </ul>
 </div>
