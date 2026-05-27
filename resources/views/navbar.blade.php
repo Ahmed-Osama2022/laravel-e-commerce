@@ -137,7 +137,7 @@
   </div>
 </nav>
 
-<hr class="container my-1" />
+{{-- <hr class="container my-1" /> --}}
 
 {{-- Search Overlay (mobile only) --}}
 <div id="search-overlay" class="search-overlay d-md-none">
