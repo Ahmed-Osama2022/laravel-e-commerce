@@ -98,7 +98,7 @@
     }
 
     .search-overlay__input::placeholder {
-      color: rgba(255, 255, 255, 0.5);
+      color: rgba(255, 255, 255, 0.85);
     }
 
     .search-overlay__input::-webkit-search-cancel-button {
@@ -113,7 +113,7 @@
       cursor: pointer;
       transition: color 0.2s ease;
     }
-    
+
     .search-overlay__submit:hover,
     .search-overlay__submit:active {
       color: var(--bs-orange, #ff5722);
