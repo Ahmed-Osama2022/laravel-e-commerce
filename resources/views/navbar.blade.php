@@ -116,24 +116,33 @@
       </button>
     </form>
 
-    {{-- Mobile: icon only, triggers overlay --}}
-    <button id="search-btn" class="ms-auto me-2 d-md-none btn btn-outline-orange rounded-circle" type="button">
-      <i class="fa-solid fa-magnifying-glass"></i>
-    </button>
+    {{-- Right-side actions --}}
+    <div class="d-flex align-items-center">
+      {{-- Mobile: icon only, triggers overlay --}}
+      <button id="search-btn" class="d-md-none btn btn-outline-orange rounded-circle me-3" type="button">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
 
-    {{-- Cart icon --}}
-    <a href="#" id="cart" class="d-none d-lg-block me-3 py-1 px-2 position-relative" style="width: fit-content;">
-      <i class="fa-solid fa-bag-shopping text-blue-custom" style="font-size: 20px"></i>
-      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-orange">
-        3
-      </span>
-    </a>
+      {{-- Sign In / Register --}}
+      <a href="#" class="d-none d-lg-flex align-items-center text-decoration-none text-dark fw-medium me-4 hover-text-orange transition-color">
+        <i class="fa-regular fa-user fs-5 me-2 text-blue-custom"></i>
+        <span>Sign in / Register</span>
+      </a>
 
-    {{-- Mobile menu toggler --}}
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+      {{-- Cart icon --}}
+      <a href="#" id="cart" class="d-none d-lg-block me-3 py-1 px-2 position-relative" style="width: fit-content;">
+        <i class="fa-solid fa-bag-shopping text-blue-custom" style="font-size: 20px"></i>
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-orange">
+          3
+        </span>
+      </a>
+
+      {{-- Mobile menu toggler --}}
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
   </div>
 </nav>
 
