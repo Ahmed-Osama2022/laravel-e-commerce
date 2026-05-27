@@ -1,5 +1,5 @@
 {{-- Navbar --}}
-<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+<nav class="navbar navbar-expand-lg bg-white border-bottom border-1 sticky-top">
   <style>
     .navbar {
       /* background-color: hsl(0, 0%, 99%) !important; */

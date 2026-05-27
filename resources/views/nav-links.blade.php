@@ -1,6 +1,6 @@
 {{-- The 2nd navbar --}}
-<div class="d-none d-lg-block nav-links bg-white border-top mb-3 shadow-sm">
-  <div class="container d-flex align-items-center flex-row py-1">
+<div class="d-none d-lg-block nav-links bg-white border-top mb-2">
+  <div class="container d-flex align-items-center flex-row mt-1">
     <div class="d-flex flex-row ">
       <style>
         .nav-links {
@@ -54,7 +54,7 @@
     <div class="flex-grow-1">
       <ul class="nav">
         <li class="nav-item">
-          <a class="nav-link main-nav-link active px-3 py-2" aria-current="page" href="#">Home</a>
+          <a class="nav-link main-nav-link active px-0 py-2" aria-current="page" href="#">Home</a>
         </li>
         <li class="nav-item">
           <a class="nav-link main-nav-link px-3 py-2" href="#">Shop</a>
