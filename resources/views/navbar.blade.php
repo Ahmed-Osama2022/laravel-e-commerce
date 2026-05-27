@@ -27,8 +27,10 @@
     .search-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.92);
-      z-index: 9999;
+      background: rgba(10, 28, 58, 0.96); /* Using the brand blue-dark color */
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      z-index: 1050; /* Standard Bootstrap modal z-index (9999 is too aggressive) */
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -53,6 +55,12 @@
       color: #fff;
       font-size: 1.75rem;
       cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .search-overlay__close:hover,
+    .search-overlay__close:active {
+      color: var(--bs-orange, #ff5722);
     }
 
     .search-overlay__label {
@@ -62,7 +70,7 @@
     }
 
     .search-overlay__hint {
-      color: #aaa;
+      color: rgba(255, 255, 255, 0.6);
       margin-bottom: 1.5rem;
     }
 
@@ -72,6 +80,11 @@
       width: 100%;
       max-width: 600px;
       border-bottom: 2px solid #fff;
+      transition: border-color 0.2s ease;
+    }
+
+    .search-overlay__input-wrapper:focus-within {
+      border-bottom-color: var(--bs-orange, #ff5722);
     }
 
     .search-overlay__input {
@@ -85,7 +98,7 @@
     }
 
     .search-overlay__input::placeholder {
-      color: #888;
+      color: rgba(255, 255, 255, 0.5);
     }
 
     .search-overlay__input::-webkit-search-cancel-button {
@@ -98,6 +111,12 @@
       color: #fff;
       font-size: 1.25rem;
       cursor: pointer;
+      transition: color 0.2s ease;
+    }
+    
+    .search-overlay__submit:hover,
+    .search-overlay__submit:active {
+      color: var(--bs-orange, #ff5722);
     }
   </style>
 

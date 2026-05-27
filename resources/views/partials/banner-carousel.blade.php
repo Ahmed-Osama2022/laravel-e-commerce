@@ -33,7 +33,7 @@
   } */
 
   .carousel-caption {
-    z-index: 99999999;
+    z-index: 99;
   }
 
   /* for small screen sizes  */
