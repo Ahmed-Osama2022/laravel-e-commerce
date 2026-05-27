@@ -4,7 +4,9 @@
     /* filter: grayscale(35%); */
   }
   .carousel-item.active img {
-    animation: zoomIn 4s ease-out both;
+    animation: zoomIn 4s ease-out;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
   }
   @keyframes zoomIn {
     0% { transform: scale(1); }
@@ -84,14 +86,22 @@
         </div>
       </div>
     </div>
+
     <div class="carousel-item">
       <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=900&h=400&fit=crop" class="d-block w-100"
            alt="Sale items" style="height: 400px; object-fit: cover;">
       <div class="carousel-caption text-center text-md-start">
         <h1 class="h1-font ">Summer Sale</h1>
         <p>Up to 50% off on selected items.</p>
+
+  <div class="d-flex align-items-center flex-row mt-5 pt-3 gap-3">
+          <button class="btn btn-orange text-white border-2 fs-6 fw-bold px-4 py-3">Shop Now <span class="ms-2"> > </span>
+          </button>
+          <button class="btn btn-outline-orange border-2 text-white fs-6 fw-bold px-4 py-3">Learn More</button>
+        </div>
       </div>
     </div>
+
     <div class="carousel-item">
       <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&h=400&fit=crop" class="d-block w-100"
            alt="Featured products" style="height: 400px; object-fit: cover;">
@@ -99,6 +109,11 @@
         <h1 class="h1-font">Featured Products</h1>
         <p>Handpicked favorites just for you.</p>
 
+          <div class="d-flex align-items-center flex-row mt-5 pt-3 gap-3">
+          <button class="btn btn-orange text-white border-2 fs-6 fw-bold px-4 py-3">Shop Now <span class="ms-2"> > </span>
+          </button>
+          <button class="btn btn-outline-orange border-2 text-white fs-6 fw-bold px-4 py-3">Learn More</button>
+        </div>
       </div>
     </div>
 
