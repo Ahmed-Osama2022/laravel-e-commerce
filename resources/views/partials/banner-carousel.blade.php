@@ -1,138 +1,127 @@
 <style>
   .carousel-item img {
-    filter: brightness(0.65);
-    /* filter: grayscale(35%); */
+    filter: brightness(0.7);
+    height: 60vh;
+    min-height: 500px;
+    object-fit: cover;
   }
+
   .carousel-item.active img {
-    animation: zoomIn 4s ease-out;
-    animation-direction: alternate;
-    animation-iteration-count: infinite;
+    animation: kenBurns 15s ease-out forwards;
   }
-  @keyframes zoomIn {
+
+  @keyframes kenBurns {
     0% { transform: scale(1); }
-    100% { transform: scale(1.2); }
+    100% { transform: scale(1.15); }
   }
 
   #fade-shape {
-    background: #0f2c59; /* use new deep blue */
     background: linear-gradient(90deg, rgba(15, 44, 89, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
-
-    opacity: 50%;
-    /* transform: translateY(100%); */
-    /* transition: opacity 0.4s ease, transform 0.4s ease; */
+    opacity: 0.6;
     z-index: 1;
+    pointer-events: none;
+  }
+
+  .carousel-caption {
+    z-index: 99;
+    top: 20%;
+    right: 10%;
+    left: 10%;
+    bottom: auto;
+    color: var(--bs-carousel-caption-color);
   }
 
   .carousel-caption .btn { transition: transform 0.3s ease; }
   .carousel-caption .btn:hover { transform: translateY(-3px) scale(1.03); }
 
-  /* #carouselExampleCaptions:hover #fade-shape,
-  #carouselExampleCaptions:focus-within #fade-shape {
-    opacity: 20%;
-    transform: translateY(0);
-  } */
-
-  .carousel-caption {
-    z-index: 99;
+  @media (min-width: 768px) {
+    .carousel-caption {
+      top: 25%;
+      left: 13%;
+      right: auto;
+      max-width: 50%;
+    }
   }
 
-  /* for small screen sizes  */
   @media (max-width: 767px) {
-
-    /* #carouselExampleCaptions:hover #fade-shape,
-    #carouselExampleCaptions:focus-within #fade-shape {
-      opacity: 0;
-      transform: translateY(100%);
-    } */
-  }
-
-  /* Override the default behaviour of the carousel captions */
-  .carousel-caption {
-    /* top: 50%; */
-    /* bottom: auto; */
-    /* transform: translateY(-50%); */
-    /* backdrop-filter: blur(2px); */
-    top: 3.25rem;
-    right: unset;
-    left: 13%;
-    padding-top: 1.25rem;
-    padding-bottom: 1.25rem;
-    color: var(--bs-carousel-caption-color);
-
+    .carousel-caption {
+      top: 15%;
+    }
+    .carousel-caption h1 {
+      font-size: 2.25rem;
+    }
+    .carousel-caption p {
+      font-size: 1rem !important;
+      margin-bottom: 1.5rem !important;
+    }
+    .carousel-action-btns {
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 0.75rem !important;
+    }
+    .carousel-action-btns .btn {
+      padding: 0.6rem 1.2rem !important;
+      font-size: 0.9rem !important;
+    }
   }
 </style>
 
-<div id="carouselExampleCaptions" class="carousel slide position-relative" data-bs-ride="false">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true"
-            aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+<div id="heroBannerCarousel" class="carousel slide position-relative" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-indicators z-3">
+    <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
   </div>
 
-  {{-- <div class="carousel-inner position-relative" style="border-radius: 8px; overflow: hidden;"> --}}
   <div class="carousel-inner position-relative" style="overflow: hidden;">
+    <!-- Slide 1 -->
     <div class="carousel-item active">
-      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&h=400&fit=crop" class="d-block w-100"
-           alt="Store front" style="height: 400px; object-fit: cover;">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&q=80&fit=crop" class="d-block w-100" alt="Store front">
       <div class="carousel-caption text-center text-md-start">
-        <h1 class="h1-font">New Arrivals</h1>
-        <p class="">Explore our latest collection this season.</p>
-
-        <div class="d-flex align-items-center flex-row mt-5 pt-3 gap-3">
-          <button class="btn btn-orange text-white border-2 fs-6 fw-bold px-4 py-3">Shop Now <span class="ms-2"> > </span>
-          </button>
-          <button class="btn btn-outline-orange border-2 text-white fs-6 fw-bold px-4 py-3">Learn More</button>
+        <h1 class="h1-font display-4 fw-bold">New Arrivals</h1>
+        <p class="fs-5 mb-4">Explore our latest collection this season and refresh your style.</p>
+        <div class="carousel-action-btns d-flex flex-wrap align-items-center justify-content-center justify-content-md-start gap-3">
+          <button class="btn btn-orange text-white border-2 fs-6 fw-bold px-4 py-3">Shop Now <i class="fa-solid fa-chevron-right ms-2"></i></button>
+          <button class="btn btn-outline-light border-2 px-4 py-3 fs-6 fw-bold">Learn More</button>
         </div>
       </div>
     </div>
 
+    <!-- Slide 2 -->
     <div class="carousel-item">
-      <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=900&h=400&fit=crop" class="d-block w-100"
-           alt="Sale items" style="height: 400px; object-fit: cover;">
+      <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=1600&q=80&fit=crop" class="d-block w-100" alt="Sale items">
       <div class="carousel-caption text-center text-md-start">
-        <h1 class="h1-font ">Summer Sale</h1>
-        <p>Up to 50% off on selected items.</p>
-
-  <div class="d-flex align-items-center flex-row mt-5 pt-3 gap-3">
-          <button class="btn btn-orange text-white border-2 fs-6 fw-bold px-4 py-3">Shop Now <span class="ms-2"> > </span>
-          </button>
-          <button class="btn btn-outline-orange border-2 text-white fs-6 fw-bold px-4 py-3">Learn More</button>
+        <h1 class="h1-font display-4 fw-bold">Summer Sale</h1>
+        <p class="fs-5 mb-4">Up to 50% off on selected premium items today.</p>
+        <div class="carousel-action-btns d-flex flex-wrap align-items-center justify-content-center justify-content-md-start gap-3">
+          <button class="btn btn-orange text-white border-2 fs-6 fw-bold px-4 py-3">Shop Now <i class="fa-solid fa-chevron-right ms-2"></i></button>
+          <button class="btn btn-outline-light border-2 px-4 py-3 fs-6 fw-bold">Learn More</button>
         </div>
       </div>
     </div>
 
+    <!-- Slide 3 -->
     <div class="carousel-item">
-      <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&h=400&fit=crop" class="d-block w-100"
-           alt="Featured products" style="height: 400px; object-fit: cover;">
+      <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1600&q=80&fit=crop" class="d-block w-100" alt="Featured products">
       <div class="carousel-caption text-center text-md-start">
-        <h1 class="h1-font">Featured Products</h1>
-        <p>Handpicked favorites just for you.</p>
-
-          <div class="d-flex align-items-center flex-row mt-5 pt-3 gap-3">
-          <button class="btn btn-orange text-white border-2 fs-6 fw-bold px-4 py-3">Shop Now <span class="ms-2"> > </span>
-          </button>
-          <button class="btn btn-outline-orange border-2 text-white fs-6 fw-bold px-4 py-3">Learn More</button>
+        <h1 class="h1-font display-4 fw-bold">Featured Products</h1>
+        <p class="fs-5 mb-4">Handpicked favorites curated just for you.</p>
+        <div class="carousel-action-btns d-flex flex-wrap align-items-center justify-content-center justify-content-md-start gap-3">
+          <button class="btn btn-orange text-white border-2 fs-6 fw-bold px-4 py-3">Shop Now <i class="fa-solid fa-chevron-right ms-2"></i></button>
+          <button class="btn btn-outline-light border-2 px-4 py-3 fs-6 fw-bold">Learn More</button>
         </div>
       </div>
     </div>
 
-
-
-
-    {{-- FADE shape --}}
-    <div id="fade-shape" class="bg-blue-custom position-absolute bottom-0 right-0 start-0 w-100 p-5 h-100"></div>
+    <div id="fade-shape" class="position-absolute bottom-0 end-0 start-0 w-100 h-100"></div>
   </div>
 
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+  <button class="carousel-control-prev z-3" type="button" data-bs-target="#heroBannerCarousel" data-bs-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Previous</span>
   </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+  <button class="carousel-control-next z-3" type="button" data-bs-target="#heroBannerCarousel" data-bs-slide="next">
     <span class="carousel-control-next-icon" aria-hidden="true"></span>
     <span class="visually-hidden">Next</span>
   </button>
-
-
-
 </div>

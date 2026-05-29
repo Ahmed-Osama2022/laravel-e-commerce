@@ -138,7 +138,7 @@
     {{-- Right-side actions --}}
     <div class="d-flex align-items-center">
       {{-- Mobile: icon only, triggers overlay --}}
-      <button id="search-btn" class="d-md-none btn btn-outline-orange rounded-circle me-3" type="button">
+      <button id="search-btn" class="d-md-none btn btn-outline-blue-custom rounded-circle me-3" type="button">
         <i class="fa-solid fa-magnifying-glass"></i>
       </button>
 

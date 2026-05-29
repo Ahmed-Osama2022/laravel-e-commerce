@@ -11,7 +11,9 @@
   @vite(['resources/scss/app.scss', 'resources/js/app.js'])
 
   {{-- CSS --}}
-
+  {{-- AOS - Animate on scroll library --}}
+  <link rel="stylesheet" href="{{ asset('css/AOS.css') }}">
+  {{-- Special Styles --}}
   <link rel="stylesheet" href="{{ asset('css/global.css') }}">
   <link rel="stylesheet" href="{{ asset('css/footer.css') }}">
 
@@ -34,6 +36,20 @@
   <footer class="mt-3">
     @include('footer')
   </footer>
+
+
+   {{-- AOS - Animate on scroll library --}}
+  <script src="{{ asset('js/AOS.js') }}"></script>
+  <script>
+    AOS.init({
+      offset: 0,
+      delay: 50,
+      duration: 750,
+      easing: 'ease-in-out',
+      once: false,
+      mirror: false,
+    });
+  </script>
 </body>
 
 </html>
