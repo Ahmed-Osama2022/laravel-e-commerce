@@ -131,8 +131,9 @@
   </section>
 
   <!-- Browse by Vendor -->
-  <section id="browse-by-vendor" class="container my-5 py-5" data-aos="fade-down">
-    <div class="d-flex justify-content-between align-items-end mb-4">
+  <section id="browse-by-vendor" class="bg-light py-5" data-aos="fade-down">
+    <div class="container py-4">
+      <div class="d-flex justify-content-between align-items-end mb-4">
       <div>
         <h2 class="fw-bold mb-2">Shop by Vendor</h2>
         <p class="text-muted m-0 fs-5">Discover unique products from our top sellers</p>
@@ -201,12 +202,12 @@
         </a>
       </div>
     </div>
+    </div>
   </section>
 
   <!-- Popular Products -->
-  <section id="popular-products" class="bg-light py-5" data-aos="fade-down">
-    <div class="container py-4">
-      <div class="d-flex justify-content-between align-items-end mb-4">
+  <section id="popular-products" class="container my-5 py-5" data-aos="fade-down">
+    <div class="d-flex justify-content-between align-items-end mb-4">
         <div>
           <h2 class="fw-bold mb-2">Popular Products</h2>
           <p class="text-muted m-0 fs-5">Our top-selling items this week</p>
@@ -345,6 +346,5 @@
         </div>
 
       </div>
-    </div>
   </section>
 @endsection
