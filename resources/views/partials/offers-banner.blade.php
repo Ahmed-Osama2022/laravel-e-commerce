@@ -1,4 +1,4 @@
-<section id="offers-banner" class="container-lg my-5 py-3" data-aos="fade-up">
+<section id="offers-banner" class="container-md my-5 py-3" data-aos="fade-up">
   @php
     // The safest format for cross-browser Javascript compatibility is an ISO 8601 string.
     $offerEndDate = '2026-05-31T23:59:59+00:00';
@@ -194,6 +194,12 @@
         20%, 80% { transform: translate3d(2px,  0, 0) scale(1.1); }
         30%, 50%, 70% { transform: translate3d(-4px, 0, 0) scale(1.1); }
         40%, 60% { transform: translate3d(4px,  0, 0) scale(1.1); }
+    }
+
+    @media (max-width: 768px) {
+      #offers-banner-row {
+        border-radius: 0 !important;
+      }
     }
 </style>
 
