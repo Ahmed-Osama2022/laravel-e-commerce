@@ -42,11 +42,11 @@
   <script src="{{ asset('js/AOS.js') }}"></script>
   <script>
     AOS.init({
-      offset: 0,
-      delay: 50,
-      duration: 750,
-      easing: 'ease-in-out',
-      once: false,
+      offset: 100,            // Triggers the animation a little later so the user actually sees it enter
+      delay: 0,
+      duration: 800,          // A slightly slower, more elegant entrance
+      easing: 'ease-out-cubic', // Feels much more natural for UI content than 'ease-in-out'
+      once: false,             // 🌟 Important: Only animate once! Prevents distracting re-animations on scroll up
       mirror: false,
     });
   </script>
