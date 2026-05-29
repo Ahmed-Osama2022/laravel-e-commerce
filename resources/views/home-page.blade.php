@@ -205,6 +205,9 @@
     </div>
   </section>
 
+  {{-- Offers Banner --}}
+  @include('partials.offers-banner')
+
   <!-- Popular Products -->
   <section id="popular-products" class="container my-5 py-5" data-aos="fade-down">
     <div class="d-flex justify-content-between align-items-end mb-4">

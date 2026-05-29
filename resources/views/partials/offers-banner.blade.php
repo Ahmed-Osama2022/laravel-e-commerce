@@ -1,0 +1,151 @@
+<section id="offers-banner" class="container my-5 py-3" data-aos="fade-up">
+  @php
+
+    $offerEndDate =
+  @endphp
+    <div class="row bg-dark text-white rounded-5 overflow-hidden shadow-lg position-relative align-items-center" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364) !important;">
+        <!-- Mobile Background Image (Visible only on smaller screens) -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-lg-none z-0 p-0" style="pointer-events: none;">
+            <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=800&fit=crop" class="w-100 h-100" style="object-fit: cover; opacity: 0.3;" alt="Sale Background">
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+        </div>
+
+        <!-- Abstract Shapes / Background Decor -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 opacity-25 z-0" style="background-image: radial-gradient(circle at 20% 50%, var(--bs-orange, #ff5722) 0%, transparent 50%); pointer-events: none;"></div>
+        <div class="position-absolute bottom-0 end-0 w-100 h-100 opacity-25 z-0" style="background-image: radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.2) 0%, transparent 40%); pointer-events: none;"></div>
+
+        <div class="col-lg-6 p-5 p-lg-5 position-relative z-1 d-flex flex-column justify-content-center h-100">
+            <span class="badge bg-orange text-white rounded-pill px-3 py-2 mb-3 align-self-start text-uppercase shadow-sm fw-bold" style="letter-spacing: 2px;">Multi-Vendor Deals</span>
+            <h2 class="display-4 fw-bolder mb-3 lh-sm text-white">Summer Sale Is <span class="text-orange position-relative">Here!
+                <svg class="position-absolute w-100" style="bottom: 0px; left: 0; height: 12px; z-index: -1" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0 15 Q50 0 100 15" fill="none" stroke="var(--bs-orange, #ff5722)" stroke-width="8"/></svg>
+            </span></h2>
+            <p class="fs-5 mb-4 text-white-50">Get up to <strong class="text-white">50% off</strong> on selected items across top-rated vendors. Discover unique products and exceptional quality from multiple shops.</p>
+
+            <div class="d-flex align-items-center gap-3 flex-wrap">
+                <a href="#" class="btn btn-orange btn-lg text-white rounded-pill px-5 py-3 fw-bold shadow-lg transition-transform hover-scale">
+                    Shop The Sale
+                </a>
+                <a href="#" class="btn btn-outline-light btn-lg rounded-pill px-4 py-3 fw-bold transition-transform hover-scale">
+                    View Details
+                </a>
+            </div>
+
+            <!-- Countdown Timer (Dynamic) -->
+            <div id="offer-countdown" class="d-flex gap-3 mt-5" data-end-date="{{ $offerEndDate ?? \Carbon\Carbon::now()->addDays(3)->addHours(12)->addMinutes(45)->toIso8601String() }}">
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-10 rounded-4 p-2 shadow-sm d-flex align-items-center justify-content-center" style="min-width: 65px; min-height: 65px; backdrop-filter: blur(10px);">
+                        <span id="countdown-days" class="fs-3 fw-bold d-block text-white m-0 lh-1">00</span>
+                    </div>
+                    <small class="text-white-50 text-uppercase fw-bold mt-2 d-block" style="font-size: 0.75rem; letter-spacing: 1px;">Days</small>
+                </div>
+                <div class="text-center text-white-50 fs-3 fw-bold py-2 lh-1">:</div>
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-10 rounded-4 p-2 shadow-sm d-flex align-items-center justify-content-center" style="min-width: 65px; min-height: 65px; backdrop-filter: blur(10px);">
+                        <span id="countdown-hours" class="fs-3 fw-bold d-block text-white m-0 lh-1">00</span>
+                    </div>
+                    <small class="text-white-50 text-uppercase fw-bold mt-2 d-block" style="font-size: 0.75rem; letter-spacing: 1px;">Hours</small>
+                </div>
+                <div class="text-center text-white-50 fs-3 fw-bold py-2 lh-1">:</div>
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-10 rounded-4 p-2 shadow-sm d-flex align-items-center justify-content-center" style="min-width: 65px; min-height: 65px; backdrop-filter: blur(10px);">
+                        <span id="countdown-mins" class="fs-3 fw-bold d-block text-white m-0 lh-1">00</span>
+                    </div>
+                    <small class="text-white-50 text-uppercase fw-bold mt-2 d-block" style="font-size: 0.75rem; letter-spacing: 1px;">Mins</small>
+                </div>
+                <div class="text-center text-white-50 fs-3 fw-bold py-2 lh-1 d-none d-sm-block">:</div>
+                <div class="text-center d-none d-sm-block">
+                    <div class="bg-white bg-opacity-10 rounded-4 p-2 shadow-sm d-flex align-items-center justify-content-center" style="min-width: 65px; min-height: 65px; backdrop-filter: blur(10px);">
+                        <span id="countdown-secs" class="fs-3 fw-bold d-block text-white m-0 lh-1">00</span>
+                    </div>
+                    <small class="text-white-50 text-uppercase fw-bold mt-2 d-block" style="font-size: 0.75rem; letter-spacing: 1px;">Secs</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 d-none d-lg-block position-relative min-vh-50 p-0 text-center">
+            <!-- Image with some overlapping elements -->
+            <div class="position-relative h-100 d-flex align-items-center justify-content-center p-4">
+               <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=800&fit=crop" class="img-fluid rounded-4 shadow-lg sale-img-float" alt="Summer Sale" style="object-fit: cover; max-height: 400px; transform: rotate(2deg); transition: transform 0.5s ease;">
+
+               <!-- Floating elements -->
+               <div class="position-absolute bg-white rounded-circle d-flex align-items-center justify-content-center shadow-lg transform-shake cursor-pointer z-3" style="width: 80px; height: 80px; top: 10%; right: 10%;">
+                   <span class="fw-bolder fs-4 text-orange">-50%</span>
+               </div>
+               <div class="position-absolute bg-blue-custom text-white rounded-circle d-flex align-items-center justify-content-center shadow-lg z-3" style="width: 60px; height: 60px; bottom: 15%; left: 5%; animation: float-icon 3s ease-in-out infinite;">
+                   <i class="fa-solid fa-gift fs-4"></i>
+               </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .hover-scale {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-scale:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3) !important;
+    }
+    @keyframes float-icon {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-15px); }
+        100% { transform: translateY(0px); }
+    }
+    .sale-img-float:hover {
+        transform: rotate(0deg) scale(1.05) !important;
+    }
+    .transform-shake {
+        transition: all 0.3s ease;
+    }
+    .transform-shake:hover {
+        animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+        transform: scale(1.1);
+    }
+    @keyframes shake {
+        10%, 90% { transform: translate3d(-1px, 0, 0) scale(1.1); }
+        20%, 80% { transform: translate3d(2px, 0, 0) scale(1.1); }
+        30%, 50%, 70% { transform: translate3d(-4px, 0, 0) scale(1.1); }
+        40%, 60% { transform: translate3d(4px, 0, 0) scale(1.1); }
+    }
+</style>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const countdownElement = document.getElementById('offer-countdown');
+        if (!countdownElement) return;
+
+        const targetDateString = countdownElement.getAttribute('data-end-date');
+        if (!targetDateString) return;
+
+        const countDownDate = new Date(targetDateString).getTime();
+
+        const updateTimer = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+
+            if (distance < 0) {
+                clearInterval(updateTimer);
+                document.getElementById("countdown-days").innerText = "00";
+                document.getElementById("countdown-hours").innerText = "00";
+                document.getElementById("countdown-mins").innerText = "00";
+                if(document.getElementById("countdown-secs")) {
+                    document.getElementById("countdown-secs").innerText = "00";
+                }
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("countdown-days").innerText = days < 10 ? '0' + days : days;
+            document.getElementById("countdown-hours").innerText = hours < 10 ? '0' + hours : hours;
+            document.getElementById("countdown-mins").innerText = minutes < 10 ? '0' + minutes : minutes;
+            if(document.getElementById("countdown-secs")) {
+                document.getElementById("countdown-secs").innerText = seconds < 10 ? '0' + seconds : seconds;
+            }
+        }, 1000);
+    });
+</script>
