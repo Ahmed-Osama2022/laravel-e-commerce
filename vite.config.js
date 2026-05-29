@@ -9,7 +9,18 @@ export default defineConfig({
         "resources/scss/app.scss", // <-- scss instead of css
         "resources/js/app.js",
       ],
-      refresh: true,
+      // refresh: ["resources/views/**", "routes/**"],
     }),
+    {
+      name: "blade",
+      handleHotUpdate({ file, server }) {
+        if (file.endsWith(".blade.php")) {
+          server.ws.send({
+            type: "full-reload",
+            path: "*",
+          });
+        }
+      },
+    },
   ],
 });
