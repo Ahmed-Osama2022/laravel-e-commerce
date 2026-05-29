@@ -37,7 +37,6 @@
     @include('footer')
   </footer>
 
-
    {{-- AOS - Animate on scroll library --}}
   <script src="{{ asset('js/AOS.js') }}"></script>
   <script>
