@@ -17,7 +17,7 @@
 // JS:          new Date("2026-06-15T23:59:00+03:00") → correct local countdown ✅
 
   @endphp
-    <div class="row bg-dark text-white rounded-5 overflow-hidden shadow-lg position-relative align-items-center" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364) !important;">
+    <div class="row bg-dark text-white rounded-5 overflow-hidden shadow-lg position-relative align-items-center" id="offers-banner-row">
         <!-- Mobile Background Image (Visible only on smaller screens) -->
         <div class="position-absolute top-0 start-0 w-100 h-100 d-lg-none z-0 p-0" style="pointer-events: none;">
             <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=800&fit=crop" class="w-100 h-100" style="object-fit: cover; opacity: 0.3;" alt="Sale Background">
@@ -96,6 +96,9 @@
 </section>
 
 <style>
+  #offers-banner-row{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364) !important;
+  }
     .hover-scale {
         transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
