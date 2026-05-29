@@ -58,6 +58,20 @@
       color: var(--bs-orange, #ff5722);
       filter: brightness(0.8);
     }
+
+    .vendor-avatar-container {
+      border: 3px solid transparent;
+    }
+
+    .vendor-card-link:hover .vendor-avatar-container {
+      transform: translateY(-6px);
+      box-shadow: 0 1rem 3rem rgba(0, 0, 0, .1) !important;
+      border: 3px solid var(--bs-orange, #ff5722);
+    }
+
+    .vendor-card-link:hover .vendor-name {
+      color: var(--bs-orange, #ff5722) !important;
+    }
   </style>
 
   <section id="banner">
@@ -111,6 +125,79 @@
               <span class="btn btn-outline-light rounded-pill align-self-start px-4 fw-bold">Shop Now</span>
             </div>
           </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Browse by Vendor -->
+  <section id="browse-by-vendor" class="container my-5 py-5">
+    <div class="d-flex justify-content-between align-items-end mb-4">
+      <div>
+        <h2 class="fw-bold mb-2">Shop by Vendor</h2>
+        <p class="text-muted m-0 fs-5">Discover unique products from our top sellers</p>
+      </div>
+      <a href="#" class="text-orange fs-5 fw-bold text-decoration-none hover-text-orange-dark transition-colors">All Vendors <i class="fa-solid fa-arrow-right ms-1"></i></a>
+    </div>
+    <div class="row g-4">
+      <!-- Vendor Card 1 -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <a href="#" class="text-decoration-none text-center d-block vendor-card-link">
+          <div class="vendor-avatar-container mx-auto mb-3 rounded-circle overflow-hidden shadow-sm bg-white d-flex align-items-center justify-content-center" style="width: 120px; height: 120px; transition: all 0.3s ease;">
+             <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200&h=200&fit=crop" alt="Tech Haven" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+          </div>
+          <h5 class="fw-bold text-dark m-0 vendor-name transition-colors">Tech Haven</h5>
+          <small class="text-muted">124 Products</small>
+        </a>
+      </div>
+      <!-- Vendor Card 2 -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <a href="#" class="text-decoration-none text-center d-block vendor-card-link">
+          <div class="vendor-avatar-container mx-auto mb-3 rounded-circle overflow-hidden shadow-sm bg-white d-flex align-items-center justify-content-center" style="width: 120px; height: 120px; transition: all 0.3s ease;">
+             <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=200&h=200&fit=crop" alt="Gift & Co." class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+          </div>
+          <h5 class="fw-bold text-dark m-0 vendor-name transition-colors">Gift & Co.</h5>
+          <small class="text-muted">86 Products</small>
+        </a>
+      </div>
+      <!-- Vendor Card 3 -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <a href="#" class="text-decoration-none text-center d-block vendor-card-link">
+          <div class="vendor-avatar-container mx-auto mb-3 rounded-circle overflow-hidden shadow-sm bg-white d-flex align-items-center justify-content-center" style="width: 120px; height: 120px; transition: all 0.3s ease;">
+             <img src="https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d?w=200&h=200&fit=crop" alt="Home Decor" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+          </div>
+          <h5 class="fw-bold text-dark m-0 vendor-name transition-colors">Home Decor</h5>
+          <small class="text-muted">215 Products</small>
+        </a>
+      </div>
+      <!-- Vendor Card 4 -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <a href="#" class="text-decoration-none text-center d-block vendor-card-link">
+          <div class="vendor-avatar-container mx-auto mb-3 rounded-circle overflow-hidden shadow-sm bg-white d-flex align-items-center justify-content-center" style="width: 120px; height: 120px; transition: all 0.3s ease;">
+             <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?w=200&h=200&fit=crop" alt="Sports Gear" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+          </div>
+          <h5 class="fw-bold text-dark m-0 vendor-name transition-colors">Sports Gear</h5>
+          <small class="text-muted">142 Products</small>
+        </a>
+      </div>
+      <!-- Vendor Card 5 -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <a href="#" class="text-decoration-none text-center d-block vendor-card-link">
+          <div class="vendor-avatar-container mx-auto mb-3 rounded-circle overflow-hidden shadow-sm bg-white d-flex align-items-center justify-content-center" style="width: 120px; height: 120px; transition: all 0.3s ease;">
+             <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=200&h=200&fit=crop" alt="Fashion Store" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+          </div>
+          <h5 class="fw-bold text-dark m-0 vendor-name transition-colors">Fashion Store</h5>
+          <small class="text-muted">300+ Products</small>
+        </a>
+      </div>
+      <!-- Vendor Card 6 -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <a href="#" class="text-decoration-none text-center d-block vendor-card-link">
+          <div class="vendor-avatar-container mx-auto mb-3 rounded-circle overflow-hidden shadow-sm bg-white d-flex align-items-center justify-content-center" style="width: 120px; height: 120px; transition: all 0.3s ease;">
+             <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=200&h=200&fit=crop" alt="Beauty Hub" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+          </div>
+          <h5 class="fw-bold text-dark m-0 vendor-name transition-colors">Beauty Hub</h5>
+          <small class="text-muted">95 Products</small>
         </a>
       </div>
     </div>
