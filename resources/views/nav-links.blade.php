@@ -54,7 +54,7 @@
     <div class="flex-grow-1">
       <ul class="nav">
         <li class="nav-item">
-          <a class="nav-link main-nav-link active px-0 py-2" aria-current="page" href="#">Home</a>
+          <a class="nav-link main-nav-link active px-3 py-2" aria-current="page" href="#">Home</a>
         </li>
         <li class="nav-item">
           <a class="nav-link main-nav-link px-3 py-2" href="#">Shop</a>
