@@ -17,6 +17,7 @@ return new class extends Migration
       $table->foreignIdFor(Vendor::class)->constrained();
       // NOTE: 'name' can't be unique (since it will be used for all the vendors)!
       $table->string('name', 65)->index();
+      $table->string('slug', 45)->unique();
       $table->timestamps();
     });
   }
