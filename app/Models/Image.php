@@ -9,4 +9,10 @@ class Image extends Model
 {
     /** @use HasFactory<\Database\Factories\ImageFactory> */
     use HasFactory;
+
+    protected $fillable = [
+        'image_url',
+        'imageable_id',
+        'imageable_type',
+    ];
 }
