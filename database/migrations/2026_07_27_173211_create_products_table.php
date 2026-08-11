@@ -21,7 +21,7 @@ return new class extends Migration
       $table->string('slug', 45)->unique();
       $table->decimal('price', 10, 2);
       $table->string('description')->nullable();
-      $table->$table->timestamps();
+      $table->timestamps();
     });
   }
 
