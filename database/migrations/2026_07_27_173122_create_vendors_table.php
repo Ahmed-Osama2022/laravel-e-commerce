@@ -1,5 +1,6 @@
 <?php
 
+use App\Enums\VendorStatus;
 use App\Models\User;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
@@ -19,7 +20,7 @@ return new class extends Migration
       $table->string('store_slug', 35)->unique();
       $table->string('phone', 45);
       $table->text('address')->nullable();
-      $table->enum('status', ['pending', 'active', 'suspended']);
+      $table->enum('status', array_column(VendorStatus::cases(), 'value'));
       $table->timestamps();
     });
   }

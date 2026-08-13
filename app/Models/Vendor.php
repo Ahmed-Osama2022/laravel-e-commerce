@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Enums\VendorStatus;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -21,6 +22,17 @@ class Vendor extends Model
     'address',
     'status',
   ];
+
+  /**
+   * |----------------- Casts ----------------|
+   */
+
+  protected function casts(): array
+  {
+    return [
+      'status' => VendorStatus::class,
+    ];
+  }
 
   /**
    * |----------- Relationships --------------|

@@ -2,6 +2,7 @@
 
 namespace Database\Factories;
 
+use App\Enums\VendorStatus;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Str;
@@ -26,7 +27,7 @@ class VendorFactory extends Factory
       'store_slug' => Str::substr(Str::slug($storeName) . '-' . Str::lower(Str::random(6)), 0, 35),
       'phone' => fake()->unique()->phoneNumber(),
       'address' => fake()->address(),
-      'status' => fake()->randomElement(['pending', 'active', 'suspended']),
+      'status' => fake()->randomElement(VendorStatus::cases()),
     ];
   }
 
@@ -36,7 +37,7 @@ class VendorFactory extends Factory
   public function active(): static
   {
     return $this->state(fn (array $attributes) => [
-      'status' => 'active',
+      'status' => VendorStatus::Active,
     ]);
   }
 }
