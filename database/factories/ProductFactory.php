@@ -28,7 +28,7 @@ class ProductFactory extends Factory
             'name' => $name,
             'slug' => Str::substr(Str::slug($name) . '-' . Str::lower(Str::random(6)), 0, 45),
             'price' => fake()->randomFloat(2, 1, 1000),
-            'description' => fake()->paragraph(),
+            'description' => Str::substr(fake()->paragraph(), 0, 255),
         ];
     }
 
